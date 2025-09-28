@@ -1,0 +1,10 @@
+C:\Apps Dev\Vehicle-Registration-System\Vehicle-Registration-System\bin\Debug\Vehicle-Registration-System.exe.config
+C:\Apps Dev\Vehicle-Registration-System\Vehicle-Registration-System\bin\Debug\Vehicle-Registration-System.exe
+C:\Apps Dev\Vehicle-Registration-System\Vehicle-Registration-System\bin\Debug\Vehicle-Registration-System.pdb
+C:\Apps Dev\Vehicle-Registration-System\Vehicle-Registration-System\obj\Debug\Vehicle-Registration-System.csproj.AssemblyReference.cache
+C:\Apps Dev\Vehicle-Registration-System\Vehicle-Registration-System\obj\Debug\Vehicle_Registration_System.Form1.resources
+C:\Apps Dev\Vehicle-Registration-System\Vehicle-Registration-System\obj\Debug\Vehicle_Registration_System.Properties.Resources.resources
+C:\Apps Dev\Vehicle-Registration-System\Vehicle-Registration-System\obj\Debug\Vehicle-Registration-System.csproj.GenerateResource.cache
+C:\Apps Dev\Vehicle-Registration-System\Vehicle-Registration-System\obj\Debug\Vehicle-Registration-System.csproj.CoreCompileInputs.cache
+C:\Apps Dev\Vehicle-Registration-System\Vehicle-Registration-System\obj\Debug\Vehicle-Registration-System.exe
+C:\Apps Dev\Vehicle-Registration-System\Vehicle-Registration-System\obj\Debug\Vehicle-Registration-System.pdb
